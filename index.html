@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sekira | Telegram Bot Developer</title>
+    <!-- Современный шрифт Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Иконки FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar fade-in-top">
+        <div class="logo">SEKIRA<span>.</span></div>
+        <a href="https://github.com/sekira578" target="_blank" class="github-link">
+            <i class="fa-brands fa-github"></i> GitHub
+        </a>
+    </nav>
+
+    <!-- Главный экран (Hero) -->
+    <header class="hero">
+        <div class="hero-content fade-in-up">
+            <div class="badge">Сборка и администрирование</div>
+            <h1>Умные <span class="accent-text">Telegram-боты</span><br> для вашего бизнеса</h1>
+            <p>Я создаю автоматизированные решения, которые экономят ваше время и увеличивают продажи. От простых визиток до сложных интернет-магазинов прямо в мессенджере.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">Смотреть проекты</a>
+                <a href="https://t.me/sekira578" target="_blank" class="btn btn-secondary">Связаться в TG</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Секция Портфолио (Bento Grid) -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-title fade-in-up">
+            <h2>Мои услуги и проекты</h2>
+            <p>Всё, что нужно для автоматизации</p>
+        </div>
+        
+        <!-- Контейнер для карточек, которые подгрузятся из JSON -->
+        <div id="bento-container" class="bento-container">
+            <!-- Сюда JS вставит карточки -->
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <p>© 2024 Sekira. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

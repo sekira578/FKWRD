@@ -1,0 +1,43 @@
+[{
+    "title": "E-commerce Боты",
+    "description": "Полноценные интернет-магазины внутри Telegram с корзиной, оплатой и интеграцией с CRM.",
+    "icon": "fa-solid fa-cart-shopping",
+    "tags": ["Python", "Aiogram", "PostgreSQL", "ЮKassa"],
+    "link": "#"
+  },
+  {
+    "title": "AI Интеграции",
+    "description": "Подключение ChatGPT и других нейросетей для умной поддержки клиентов в режиме 24/7. Бот сам отвечает на вопросы по базе знаний.",
+    "icon": "fa-solid fa-robot",
+    "tags": ["OpenAI API", "Python", "Prompt Engineering"],
+    "link": "#"
+  },
+  {
+    "title": "Утилиты для Админов",
+    "description": "Системы авто-модерации чатов, защита от спама, автоматическая публикация постов (отложка).",
+    "icon": "fa-solid fa-shield-halved",
+    "tags": ["Telethon", "SQLite", "Filters"],
+    "link": "#"
+  },
+  {
+    "title": "Crypto Trackers",
+    "description": "Боты для отслеживания курсов криптовалют, уведомлений о дропах и P2P связках.",
+    "icon": "fa-brands fa-bitcoin",
+    "tags": ["WebSockets", "Binance API", "Redis"],
+    "link": "#"
+  },
+  {
+    "title": "Системы Бронирования",
+    "description": "Запись на услуги (барбершопы, автосервисы) через WebApp интерфейс внутри Telegram.",
+    "icon": "fa-regular fa-calendar-check",
+    "tags":["Telegram WebApp", "JS", "Node.js"],
+    "link": "#"
+  },
+  {
+    "title": "Воронки продаж",
+    "description": "Прогревающие боты для онлайн-школ. Сбор заявок, рассылки, триггерные сообщения.",
+    "icon": "fa-solid fa-filter-circle-dollar",
+    "tags": ["Aiogram", "Analytics", "CRM"],
+    "link": "#"
+  }
+]

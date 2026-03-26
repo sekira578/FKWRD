@@ -1,0 +1,250 @@
+/* Базовые настройки и переменные */
+:root {
+    --bg-color: #0d1117;
+    --card-bg: rgba(22, 27, 34, 0.6);
+    --card-border: rgba(255, 255, 255, 0.08);
+    --accent: #2AABEE; /* Telegram Blue */
+    --accent-glow: rgba(42, 171, 238, 0.5);
+    --text-main: #ffffff;
+    --text-muted: #8b949e;
+    --font-main: 'Outfit', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: var(--font-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Фоновое свечение */
+body::before {
+    content: '';
+    position: fixed;
+    top: -20%; left: -10%;
+    width: 50vw; height: 50vw;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 60%);
+    filter: blur(120px);
+    z-index: -1;
+    opacity: 0.3;
+}
+
+/* Навигация */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5%;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.logo span { color: var(--accent); }
+
+.github-link {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease;
+}
+.github-link:hover { color: var(--accent); }
+
+/* Главный экран */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 5%;
+}
+
+.hero-content { max-width: 800px; }
+
+.badge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: rgba(42, 171, 238, 0.1);
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.accent-text {
+    background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 14px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #fff;
+    box-shadow: 0 10px 20px rgba(42, 171, 238, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(42, 171, 238, 0.5);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--card-border);
+}
+
+.btn-secondary:hover { background: rgba(255, 255, 255, 0.05); }
+
+/* Секция Портфолио */
+.portfolio {
+    padding: 100px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h2 { font-size: 2.5rem; margin-bottom: 10px; }
+.section-title p { color: var(--text-muted); font-size: 1.1rem; }
+
+/* BENTO GRID - Нестандартная сетка */
+.bento-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(220px, auto);
+    gap: 24px;
+}
+
+.bento-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 24px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.bento-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: var(--accent);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(42, 171, 238, 0.05);
+}
+
+/* Специфичные размеры карточек */
+.card-0 { grid-column: span 2; grid-row: span 1; } /* Широкая */
+.card-1 { grid-column: span 1; grid-row: span 2; } /* Высокая */
+.card-2 { grid-column: span 1; grid-row: span 1; } /* Квадрат */
+.card-3 { grid-column: span 1; grid-row: span 1; } /* Квадрат */
+.card-4 { grid-column: span 2; grid-row: span 1; } /* Широкая */
+.card-5 { grid-column: span 1; grid-row: span 1; } /* Квадрат */
+
+/* Внутренности карточки */
+.card-icon {
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.bento-card h3 { font-size: 1.5rem; margin-bottom: 10px; }
+.bento-card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; flex-grow: 1; }
+
+.card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.card-tags span {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--card-border);
+}
+
+/* Анимации появления */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in-top {
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.visible { opacity: 1; transform: translateY(0); }
+
+/* Адаптив для телефонов и планшетов */
+@media (max-width: 900px) {
+    .bento-container { grid-template-columns: repeat(2, 1fr); }
+    .card-0, .card-1, .card-2, .card-3, .card-4, .card-5 {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+    .hero h1 { font-size: 2.8rem; }
+}
+
+@media (max-width: 600px) {
+    .bento-container { grid-template-columns: 1fr; }
+    .hero-buttons { flex-direction: column; }
+}
